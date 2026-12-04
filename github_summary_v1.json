@@ -4,7 +4,7 @@
     "name": "GitHub",
     "url": "https://www.githubstatus.com",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-03T11:56:03.640Z"
+    "updated_at": "2026-12-04T04:39:20.522Z"
   },
   "components": [
     {
@@ -102,7 +102,7 @@
       "name": "Actions",
       "status": "operational",
       "created_at": "2019-11-13T18:02:19.432Z",
-      "updated_at": "2026-12-02T19:12:37.632Z",
+      "updated_at": "2026-12-04T01:31:01.712Z",
       "position": 7,
       "description": "Workflows, Compute and Orchestration for GitHub Actions",
       "showcase": true,
@@ -188,161 +188,7 @@
       "only_show_if_degraded": false
     }
   ],
-  "incidents": [
-    {
-      "id": "1hp0szvgfvx1",
-      "name": "Disruption with some GitHub services",
-      "status": "monitoring",
-      "created_at": "2026-12-03T11:29:40.634Z",
-      "updated_at": "2026-12-03T11:56:03.638Z",
-      "monitoring_at": "2026-12-03T11:56:03.609Z",
-      "resolved_at": null,
-      "impact": "critical",
-      "shortlink": "https://stspg.io/44r0zc0cdyxh",
-      "started_at": "2026-12-03T11:29:40.624Z",
-      "page_id": "kctbh9vrtdwd",
-      "incident_updates": [
-        {
-          "id": "d2tj1h0vv29v",
-          "status": "monitoring",
-          "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:56:03.609Z",
-          "updated_at": "2026-12-03T11:56:03.609Z",
-          "display_at": "2026-12-03T11:56:03.609Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "degraded_performance",
-              "new_status": "operational"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "pfrl9cjk1lw3",
-          "status": "investigating",
-          "body": "Error rates affecting MAI Code 2 have declined significantly and are now near normal. We’re continuing to monitor for sustained recovery.",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:53:53.767Z",
-          "updated_at": "2026-12-03T11:53:53.767Z",
-          "display_at": "2026-12-03T11:53:53.767Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "xz6khcgrbx7t",
-          "status": "investigating",
-          "body": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:49:50.485Z",
-          "updated_at": "2026-12-03T11:49:50.485Z",
-          "display_at": "2026-12-03T11:49:50.485Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "partial_outage",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "r2801fsz8mh0",
-          "status": "investigating",
-          "body": "Copilot AI Model Providers is experiencing degraded availability. We are continuing to investigate.",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:43:11.175Z",
-          "updated_at": "2026-12-03T11:43:11.175Z",
-          "display_at": "2026-12-03T11:43:11.175Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "major_outage",
-              "new_status": "partial_outage"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "yjh9v89w92y4",
-          "status": "investigating",
-          "body": "We are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering team is actively working on mitigations to reduce the impact and restore service reliability. We will provide further updates as our investigation progresses.",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:39:20.766Z",
-          "updated_at": "2026-12-03T11:39:20.766Z",
-          "display_at": "2026-12-03T11:39:20.766Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "major_outage",
-              "new_status": "major_outage"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "9g4t5b1qtm54",
-          "status": "investigating",
-          "body": "We are investigating reports of degraded availability for Copilot AI Model Providers",
-          "incident_id": "1hp0szvgfvx1",
-          "created_at": "2026-12-03T11:29:40.764Z",
-          "updated_at": "2026-12-03T11:29:40.764Z",
-          "display_at": "2026-12-03T11:29:40.764Z",
-          "affected_components": [
-            {
-              "code": "cnnb39dkkk82",
-              "name": "Copilot AI Model Providers",
-              "old_status": "operational",
-              "new_status": "major_outage"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "cnnb39dkkk82",
-          "name": "Copilot AI Model Providers",
-          "status": "operational",
-          "created_at": "2026-04-17T12:33:08.827Z",
-          "updated_at": "2026-12-03T11:56:03.575Z",
-          "position": 12,
-          "description": null,
-          "showcase": true,
-          "start_date": "2026-04-17",
-          "group_id": null,
-          "page_id": "kctbh9vrtdwd",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    }
-  ],
+  "incidents": [],
   "scheduled_maintenances": [],
   "status": {
     "indicator": "none",
