@@ -4,7 +4,7 @@
     "name": "GitHub",
     "url": "https://www.githubstatus.com",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-13T16:16:49.106Z"
+    "updated_at": "2026-12-14T06:13:54.356Z"
   },
   "components": [
     {
@@ -27,7 +27,7 @@
       "name": "Webhooks",
       "status": "operational",
       "created_at": "2019-11-13T18:00:24.256Z",
-      "updated_at": "2026-12-02T19:08:18.664Z",
+      "updated_at": "2026-12-13T19:30:35.050Z",
       "position": 2,
       "description": "Real time HTTP callbacks of user-generated and system events",
       "showcase": true,
